@@ -5,74 +5,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Café Aroma</title>
   <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="font-sans bg-[#FFF4E6] text-[#4B3832]">
   
-  <!-- Header -->
-  <header>
-    <nav>
-      <div class="logo">Café Aroma</div>
-      <ul class="nav-links">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#menu">Menú</a></li>
-        <li><a href="#sobre">Sobre nosotros</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <!-- Hero -->
-  <section id="inicio" class="hero">
-    <h1>El mejor café artesanal de la ciudad</h1>
-    <p>Disfrutá de un ambiente único con el sabor más auténtico.</p>
-    <a href="#menu" class="btn">Ver nuestro menú</a>
-  </section>
-
-  <!-- Sobre nosotros -->
-  <section id="sobre" class="about">
-    <h2>Sobre nosotros</h2>
-    <p>En Café Aroma combinamos la tradición del café artesanal con un espacio moderno para compartir momentos únicos.</p>
-    <img src="img/cafe-sobre.jpg" alt="Nuestro café">
-  </section>
-
-  <!-- Menú -->
-  <section id="menu" class="menu">
-    <h2>Nuestro Menú</h2>
-    <div class="menu-items">
-      <div class="item">
-        <img src="img/latte.jpg" alt="Latte">
-        <h3>Latte</h3>
-        <p>$1200</p>
+    <!-- Header -->
+    <header class="bg-[#4B3832] text-white p-4 fixed w-full top-0 shadow-md">
+      <nav class="max-w-6xl mx-auto flex justify-between items-center">
+        <div class="text-2xl font-bold">Café Aroma</div>
+        <ul class="hidden md:flex space-x-6">
+          <li><a href="#inicio" class="hover:text-[#C89F7B]">Inicio</a></li>
+          <li><a href="#menu" class="hover:text-[#C89F7B]">Menú</a></li>
+          <li><a href="#sobre" class="hover:text-[#C89F7B]">Sobre nosotros</a></li>
+          <li><a href="#contacto" class="hover:text-[#C89F7B]">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+  
+    <!-- Hero -->
+    <section id="inicio" class="h-screen flex flex-col justify-center items-center text-center bg-[url('https://images.unsplash.com/photo-1515442261605-65987783cb6c')] bg-cover bg-center text-white">
+      <div class="bg-black bg-opacity-50 p-10 rounded-xl">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">El mejor café artesanal de la ciudad</h1>
+        <p class="text-lg md:text-xl mb-6">Disfrutá de un ambiente único con el sabor más auténtico.</p>
+        <a href="#menu" class="bg-[#C89F7B] text-[#4B3832] font-semibold px-6 py-3 rounded-lg hover:bg-[#a87f61]">Ver nuestro menú</a>
       </div>
-      <div class="item">
-        <img src="img/capuccino.jpg" alt="Capuccino">
-        <h3>Capuccino</h3>
-        <p>$1300</p>
+    </section>
+  
+    <!-- Sobre nosotros -->
+    <section id="sobre" class="max-w-6xl mx-auto py-16 px-6">
+      <h2 class="text-3xl font-bold mb-6 text-center">Sobre nosotros</h2>
+      <div class="md:flex items-center gap-8">
+        <p class="md:w-1/2 text-lg leading-relaxed">
+          En Café Aroma combinamos la tradición del café artesanal con un espacio moderno para compartir momentos únicos.
+        </p>
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Nuestro café" class="md:w-1/2 rounded-lg shadow-lg mt-6 md:mt-0">
       </div>
-      <div class="item">
-        <img src="img/espresso.jpg" alt="Espresso">
-        <h3>Espresso</h3>
-        <p>$900</p>
+    </section>
+  
+    <!-- Menú -->
+    <section id="menu" class="bg-[#f9f3ef] py-16 px-6">
+      <h2 class="text-3xl font-bold mb-10 text-center">Nuestro Menú</h2>
+      <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden text-center p-6">
+          <img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13" alt="Latte" class="w-full h-48 object-cover">
+          <h3 class="text-xl font-semibold mt-4">Latte</h3>
+          <p class="text-[#C89F7B] font-bold">$1200</p>
+        </div>
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden text-center p-6">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772" alt="Capuccino" class="w-full h-48 object-cover">
+          <h3 class="text-xl font-semibold mt-4">Capuccino</h3>
+          <p class="text-[#C89F7B] font-bold">$1300</p>
+        </div>
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden text-center p-6">
+          <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03" alt="Espresso" class="w-full h-48 object-cover">
+          <h3 class="text-xl font-semibold mt-4">Espresso</h3>
+          <p class="text-[#C89F7B] font-bold">$900</p>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Contacto -->
-  <section id="contacto" class="contact">
-    <h2>Contacto</h2>
-    <p>Dirección: Av. Siempre Viva 742</p>
-    <p>Teléfono: (387) 456-7890</p>
-    <p>Email: contacto@cafearoma.com</p>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 Café Aroma - Todos los derechos reservados</p>
-    <p>Seguinos en 
-      <a href="#">Instagram</a> | 
-      <a href="#">Facebook</a>
-    </p>
-  </footer>
-
-</body>
+    </section>
+  
+    <!-- Contacto -->
+    <section id="contacto" class="max-w-6xl mx-auto py-16 px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6">Contacto</h2>
+      <p class="mb-2">📍 Dirección: Av. Siempre Viva 742</p>
+      <p class="mb-2">📞 Teléfono: (387) 456-7890</p>
+      <p>📧 Email: contacto@cafearoma.com</p>
+    </section>
+  
+    <!-- Footer -->
+    <footer class="bg-[#4B3832] text-white py-6 text-center">
+      <p>© 2025 Café Aroma - Todos los derechos reservados</p>
+      <p>Seguinos en 
+        <a href="#" class="text-[#C89F7B] hover:underline">Instagram</a> | 
+        <a href="#" class="text-[#C89F7B] hover:underline">Facebook</a>
+      </p>
+    </footer>
+  
+  </body>
 </html>
